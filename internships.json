@@ -1,0 +1,56 @@
+[
+  {
+    "title": "Frontend Engineering Intern",
+    "employer": "Juniper Labs",
+    "domain": "Engineering",
+    "mode": "Hybrid",
+    "location": "Bengaluru",
+    "duration": "12 weeks",
+    "description": "Build responsive interfaces with HTML, CSS, and JavaScript alongside a product engineering team."
+  },
+  {
+    "title": "Product Design Intern",
+    "employer": "Fieldnote Studio",
+    "domain": "Design",
+    "mode": "Remote",
+    "location": "India",
+    "duration": "10 weeks",
+    "description": "Turn research into prototypes and help improve the accessibility of a shared design system."
+  },
+  {
+    "title": "Data Analytics Intern",
+    "employer": "Lattice Works",
+    "domain": "Data",
+    "mode": "On-site",
+    "location": "Hyderabad",
+    "duration": "12 weeks",
+    "description": "Use SQL and Python to find patterns in product usage and present your findings in dashboards."
+  },
+  {
+    "title": "Backend Engineering Intern",
+    "employer": "Harbor Stack",
+    "domain": "Engineering",
+    "mode": "Remote",
+    "location": "India",
+    "duration": "16 weeks",
+    "description": "Help maintain REST APIs, add automated checks, and learn how a small platform team ships changes."
+  },
+  {
+    "title": "Content Strategy Intern",
+    "employer": "Papertrail Creative",
+    "domain": "Marketing",
+    "mode": "Hybrid",
+    "location": "Mumbai",
+    "duration": "8 weeks",
+    "description": "Research audience needs and help plan, write, and measure an editorial campaign."
+  },
+  {
+    "title": "UX Research Intern",
+    "employer": "Cedar & Form",
+    "domain": "Design",
+    "mode": "On-site",
+    "location": "Pune",
+    "duration": "10 weeks",
+    "description": "Support usability sessions, organize interview notes, and share patterns with product designers."
+  }
+]
